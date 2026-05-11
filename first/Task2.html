@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>enter your data</h2>
+
+   
+    <form method="post" action="test.py">
+
+        <!-- Username -->
+        <label for="username">(Username):</label><br>
+        <input type="text" id="username" name="username" required placeholder="ex: Ahmed123" 
+               title="It must be 5-15 characters long, letters or numbers only."><br>
+        
+        <hr>
+
+        <!-- password -->
+        <label for="password">(Password):</label><br>
+        <input type="password" id="password" name="password" 
+               placeholder="Enter a strong password"
+               title="It must contain at least 8 characters, including a capital letter, a lowercase letter, and a number."><br>
+        
+          <hr>
+        <!-- Mobile -->
+        <label for="mobile">(Mobile):</label><br>
+        <input type="tel" id="mobile" name="mobile" 
+               placeholder="+20100 (234) 123"
+               pattern="^\+20\d{10}$"
+               title="example:+2018435646"><br>
+  
+        <hr>
+
+        <!-- E-mail -->
+        <label for="email">(Email):</label><br>
+        <input type="email" id="email" name="email" required 
+               placeholder="example@domain.com"
+               title="أدخل بريداً إلكترونياً صحيحاً مثل name@example.com"><br>
+      
+        <hr>
+
+        <!-- 5. حقل Subject -->
+        <label for="subject">(Subject):</label><br>
+        <input type="text" id="subject" name="subject" 
+               placeholder="any notes"
+               title="اكتب موضوع رسالتك بوضوح"><br>
+        
+        <hr>
+
+        <!-- حقل مخفي بقيمة أي رقم (مثال: 12345) -->
+        <input type="hidden" name="secret_code" value="98765">
+
+        <!-- (Empty Form) -->
+        <input type="reset" value="Empty Form">
+        
+        <!-- (Send Data) -->
+        <input type="submit" value="Send Data">
+
+    </form>
+</body>
+</html>
